@@ -42,3 +42,5 @@ Names, years of life, places of birth and occupations. Pictures and notes are no
 - Deutsch: https://nameyourframe.github.io/kinonpaper/de.html
 - Español: https://nameyourframe.github.io/kinonpaper/es.html
 - Français: https://nameyourframe.github.io/kinonpaper/fr.html
+- Nederlands: https://nameyourframe.github.io/kinonpaper/nl.html
+- Português: https://nameyourframe.github.io/kinonpaper/pt.html
