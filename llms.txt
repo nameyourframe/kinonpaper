@@ -1,9 +1,9 @@
 # KinOnPaper
 
-> Family tree as a fan chart, pedigree chart or descendants tree: open your genealogy file (.ged) or type the names, get a print-ready poster up to A0. The file stays on your device.
+> Family tree as a tree, fan chart, solar system, Milky Way or pedigree: open your genealogy file (.ged) or type the names, up to 30 generations, PDF up to A0. The file stays on your device.
 
-- Open a file or type: Choose a genealogy file ending in .ged. Or enter up to 15 ancestors by hand.
-- Choose chart and person: Fan chart, pedigree chart or descendants tree, starting from anyone in the file.
+- Open a file or type: Choose a genealogy file ending in .ged. Or enter up to 31 people by hand.
+- Choose chart and person: 15 shapes from tree and pedigree to the solar system, starting from anyone in the file.
 - Have it printed: PDF up to A0. You can hide living people on the poster.
 
 ## Prices
@@ -15,6 +15,9 @@ Orders are not open yet. Designing and the preview are free.
 
 ### Where do I get a genealogy file?
 Almost every family history program and most websites can save your own tree as a file ending in .ged. The option is usually called “Export” or “Download tree” and sits in your tree’s settings. Open that file here.
+
+### Which shapes are there?
+Fan chart, pedigree, descendants, tree and hourglass. Solar system, planets, Milky Way and star map. Tree rings, river and honeycomb. And just for fun: folders like on a computer, a metro map and lifelines.
 
 ### I have no file. Does it still work?
 Yes. Enter yourself, your parents, grandparents and great-grandparents by hand. You can leave fields empty.
@@ -29,10 +32,10 @@ Yes. You load a picture from your device and it sits above the title. The pictur
 Tick a box and the poster shows only “Living” instead of name and year. Anyone without a death date who was born less than 110 years ago, or has no birth year, counts as living.
 
 ### How many generations fit?
-The fan chart shows up to eight generations, the pedigree chart six, the descendants tree five. For seven or eight generations I recommend A1 or larger.
+Up to 30, if they are in your genealogy file. Only known ancestors are drawn, and every line gets as much room as it needs. With many people I recommend A1 or larger. The page tells you how high the smallest names will be.
 
-### Is anything from my file missing?
-The poster shows names and years. Places, pictures and notes are not included. If someone has several sets of parents, the first is used.
+### What does the poster take from my file?
+Names, years of life, places of birth and occupations. Pictures and notes are not included. If someone has several sets of parents, the first is used.
 
 ## Languages
 - English: https://nameyourframe.github.io/kinonpaper/
